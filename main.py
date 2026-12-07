@@ -10,7 +10,7 @@ from langchain_community.llms import Ollama
 from langchain_community.embeddings import OllamaEmbeddings
 embedding = OllamaEmbeddings(model="nomic-embed-text")
 
-# 1. 加载 PDF、切片、向量库（你之前已经跑通的部分）
+# 1. 加载 PDF、切片、向量库
 pdf_path = r"D:\sx\test.pdf"
 loader = PyPDFLoader(pdf_path)
 docs = loader.load()
